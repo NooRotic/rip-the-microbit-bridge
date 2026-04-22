@@ -1,0 +1,12 @@
+{
+  "name": "rip-the-microbit-bridge-root",
+  "private": true,
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "test:hardware": "pnpm --filter @rip-the-microbit-bridge/client test:hardware"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

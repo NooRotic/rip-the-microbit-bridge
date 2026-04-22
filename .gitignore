@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.hex
+packages/firmware/build/
+.superpowers/
+*.tsbuildinfo

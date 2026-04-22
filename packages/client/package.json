@@ -1,0 +1,31 @@
+{
+  "name": "rip-the-microbit-bridge",
+  "version": "0.1.0",
+  "description": "Control BBC micro:bit V2 hardware over USB serial",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "rip-the-microbit-bridge": "dist/cli.js"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:hardware": "vitest run --testPathPattern hardware"
+  },
+  "keywords": ["microbit", "micro:bit", "serial", "hardware", "iot", "twitch"],
+  "author": "NooRotic",
+  "license": "MIT",
+  "dependencies": {
+    "serialport": "^12.0.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
