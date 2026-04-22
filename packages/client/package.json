@@ -12,7 +12,7 @@
     "build": "tsc",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:hardware": "vitest run --testPathPattern hardware"
+    "test:hardware": "vitest run --config vitest.hardware.config.ts"
   },
   "keywords": ["microbit", "micro:bit", "serial", "hardware", "iot", "twitch"],
   "author": "NooRotic",
